@@ -1,0 +1,314 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+    color: #17233c;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.site-nav {
+    position: sticky;
+    top: -1px;
+    z-index: 10;
+    height: 0;
+    line-height: 1;
+}
+
+.site-nav ul {
+    position: absolute;
+    top: 0px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.975), transparent);
+}
+
+.site-nav li {
+    text-align: center;
+    color: rgb(231, 211, 76);
+}
+
+
+
+.site-nav a {
+    display: block;
+    padding: 12px;
+    color: rgb(231, 211, 76);
+    font-size: 19px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #111;
+}
+
+.hero {
+    position: relative;
+    display: grid;
+    aspect-ratio: 16 / 9;
+    place-items: end center;
+    padding: 80px 8% 60px;
+    overflow: hidden;
+    color: #ffffff;
+    text-align: center;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.6)), url("Career.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-text p {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 12px;
+    color: rgb(231, 211, 76);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero-text h1 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: clamp(42px, 8vw, 88px);
+    line-height: 1;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.75);
+}
+
+.content-section,
+.stats-section {
+    padding: 82px 8%;
+}
+
+.intro {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.title {
+    margin: 0 0 14px;
+    color: #832541;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.section-heading h1 {
+    margin: 0 0 14px;
+    color: rgb(231, 211, 76);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.section-heading h1 {
+    margin: 0 0 14px;
+    color: #832541;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+
+.intro h2,
+.section-heading h2 {
+    margin: 0 0 18px;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.1;
+}
+
+.section-lead {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #4a5262;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.stats-section {
+    color: #17233c;
+}
+
+.barcelona {
+    background: #fff;
+}
+
+.spain {
+    background: #832541;
+    color: rgb(231, 211, 76);
+}
+
+.spain .content-header,
+.spain .section-heading
+.spain .stat-note {
+    color: rgb(231, 211, 76);
+}
+
+.section-heading {
+    max-width: 800px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stats-section.spain .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 590px;
+}
+
+.stat-card {
+    min-height: 195px;
+    padding: 28px 24px;
+    background: #f8f6f7;
+    border: 1px solid rgba(131, 37, 65, 0.14);
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(23, 35, 60, 0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 34px rgba(23, 35, 60, 0.15);
+}
+
+.stat-value {
+    color: #832541;
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1;
+}
+
+.stat-card h3 {
+    margin: 14px 0 8px;
+    color: #263248;
+    font-size: 18px;
+}
+
+.stat-card p {
+    margin: 0;
+    color: #4a5262;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.stat-note {
+    max-width: 1200px;
+    color: #4a5262;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.stat-note2 {
+    max-width: 1200px;
+    color:  rgb(231, 211, 76);
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+    margin: 20px auto;
+}
+
+
+.milestones {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.milestones .section-heading {
+    max-width: 760px;
+}
+
+.milestone-list {
+    display: grid;
+    gap: 18px;
+    max-width: 900px;
+    margin: 44px auto 0;
+}
+
+.milestone {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 22px;
+    padding: 26px;
+    background: #fff;
+    border-left: 5px solid #832541;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(23, 35, 60, 0.07);
+}
+
+.milestone-year {
+    color: #832541;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.milestone h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+.milestone p {
+    margin: 0;
+    color: #4a5262;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.related-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 40px;
+}
+
+.related-links a {
+    padding: 13px 18px;
+    color: #fff;
+    background: #832541;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.related-links a:hover,
+.related-links a:focus-visible {
+    background: #5e1930;
+    text-decoration: underline;
+}
+
