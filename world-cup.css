@@ -1,0 +1,174 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #000;
+    font-family: times new roman, sans-serif;
+}
+
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 0;
+    line-height: 1;
+}
+
+.site-nav ul {
+    position: fixed;
+    top: 0px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.975), transparent);
+}
+
+.site-nav li {
+    text-align: center;
+    color: rgb(231, 211, 76);
+}
+
+
+
+.site-nav a {
+    display: block;
+    padding: 12px;
+    color: rgb(231, 211, 76);
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #111;
+}
+
+.hero-image {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("World-cup image.png");
+    height: 110vh;
+    width: 100%;
+    top: 0;
+    background-size: cover;
+    
+}
+
+.Lamine-world-cup {
+    display: flex;
+    align-items: center;
+    min-height: 160vh;
+    padding: 80px 8%;
+    background-image: url("xy.png");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+    z-index: -5;
+}
+
+
+
+.world-cup-content {
+    position: sticky;
+    top: 40vh;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.world-cup-intro {
+    max-width: 760px;
+    margin-left: auto;
+    margin-bottom: 36px;
+    color: #17233c;
+    text-align: right;
+}
+
+.world-cup-title {
+    margin: 0 0 12px;
+    color: #832541;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.world-cup-intro h1 {
+    margin: 0 0 18px;
+    font-size: 56px;
+    line-height: 1.05;
+}
+
+.world-cup-description {
+    max-width: 50%;
+    margin: 0 0 0 auto;
+    font-size: 19px;
+    line-height: 1.7;
+    max-width: 600px;
+    text-align: right;
+}
+
+.content-section {
+    padding: 80px 8%;
+    background-color: #f5f5f5;
+    text-align: left;
+}
+
+.content-section-title {
+    margin: 0 0 12px;
+    color: #832541;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+
+.related-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.related-links a {
+    padding: 13px 18px;
+    color: #fff;
+    background: #832541;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.related-links a:hover,
+.related-links a:focus {
+    background: #641b31;
+}
+
+
+
+.closing {
+    padding: 40px 8%;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, 0.854);
+  font-size: 150px;
+}

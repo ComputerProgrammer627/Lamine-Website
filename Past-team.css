@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    font-family: times new roman, sans-serif;
+}
+
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 0;
+    line-height: 1;
+}
+
+.site-nav ul {
+    position: absolute;
+    top: 0px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.975), transparent);
+}
+
+.site-nav li {
+    text-align: center;
+    color: rgb(231, 211, 76);
+}
+
+
+
+.site-nav a {
+    display: block;
+    padding: 12px;
+    color: rgb(231, 211, 76);
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #111;
+}
+
+.page-hero {
+    position: relative;
+    display: grid;
+    aspect-ratio: 16 / 9;
+    place-items: end center;
+    padding: 80px 8% 60px;
+    overflow: hidden;
+    color: #fff;
+    text-align: center;
+}
+
+.page-hero-image {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.6)), url("Club & Country.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.page-hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+.page-hero-text p {
+    margin: 0 0 12px;
+    color: rgb(231, 211, 76);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.page-hero-text h1 {
+    margin: 0;
+    font-size: clamp(42px, 8vw, 88px);
+    line-height: 1;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.75);
+}
+
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 80px 50px 50px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.barcelona {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url("Untitled%20Design.jpg");
+}
+
+.spain {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url("x.jpg");
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    width: 100%;
+    max-width: 1400px;
+    text-align: center;
+}
+
+.hero-text {
+    flex: 1;
+    color: rgb(231, 211, 76);
+    text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero-text h4 {
+    margin: 0;
+    font-size: clamp(38px, 6vw, 86px);
+    max-width: 200%;
+}
+
+.hero-text h1 {
+    margin: 0;
+    font-size: clamp(160px, 25vw, 360px);
+    line-height: 0.9;
+}
+
+.hero-text h5 {
+    margin: 10px 0;
+    font-size: clamp(24px, 3vw, 44px);
+}
+
+.hero-text p {
+    max-width: 700px;
+    margin: 20px auto 0;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+.spain .hero-text {
+    color: rgb(209, 209, 209);
+    
+
+}
+
+.spain .hero-content {
+    flex-direction: row-reverse;
+}
+
+.lamine-image {
+    width: 45%;
+    max-height: 70vh;
+    object-fit: cover;
+    border: 5px solid rgb(231, 211, 76);
+    border-radius: 25px;
+}
+
+.spain .lamine-image {
+    width: 45%;
+    max-height: 70vh;
+    object-fit: cover;
+    border: 5px solid rgb(209, 209, 209);
+    border-radius: 25px;
+}
+
+
+.related-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 40px;
+}
+
+.related-links a {
+    padding: 13px 18px;
+    color: #fff;
+    background: #832541;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.related-links a:hover,
+.related-links a:focus-visible {
+    background: #5e1930;
+    text-decoration: underline;
+}
+
+
+
